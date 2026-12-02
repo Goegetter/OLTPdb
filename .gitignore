@@ -1,0 +1,17 @@
+# SQL Server files that must never be committed
+*.bak
+*.trn
+*.mdf
+*.ndf
+*.ldf
+
+# Editor and tool leftovers
+.vs/
+*.user
+*.suo
+*.log
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
